@@ -1,15 +1,23 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"action-pagepermissions": "ہر صفحے ہر ورتن آلا پڄ کنٹرول سنبھالو",
 	"pagepermissions": "ورقہ اجازتاں",
 	"right-pagepermissions": "ورقہ اجازتاں",
+	"pagepermissions-desc": "ایہ ایکسٹینشن ہر صفحے تے ہر ورتݨ آلے کیتے رسائی کنٹرول ݙیندی ہے",
 	"pagepermissions-title": "$1 کیتے اجازتاں",
+	"pagepermissions-not-allowed": "تہاکوں $1 دیاں اجازتاں سنبھالݨ دی اجازت کائنی",
 	"pagepermissions-tab-text": "اجازتاں",
+	"pagepermissions-usernames-placeholder": "$1 کردار کیتے ورتن آلا ناں",
+	"pagepermissions-form-desc": "<b>$1</b> کیتے کردار تے مبنی اجازتاں",
 	"pagepermissions-standardrole-reader": "قاری",
 	"pagepermissions-standardrole-editor": "ایڈیٹر",
 	"pagepermissions-standardrole-manager": "منیجر",
-	"pagepermissions-standardrole-owner": "مالک"
+	"pagepermissions-standardrole-owner": "مالک",
+	"pagepermissions-saved": "اجازتاں محفوظ تھی ڳئیاں۔",
+	"pagepermissions-duplicate-usernames-error": "ایہ ورتن آلا ناں کئی کرداراں ہیٹھ شامل کیتے ڳئے ہن - $1"
 }
